@@ -5,7 +5,7 @@
       Dongchen Si<sup>1</sup>,
       Di Wang<sup>1,2,†</sup>,
       Mingzhen Xu<sup>1</sup>,
-      Erzhong Gao<sup>2</sup>,
+      Erzhong Gao<sup>3</sup>,
       Jing Zhang<sup>1</sup>,
       Bo Du<sup>1,2,†</sup>
     </em>
